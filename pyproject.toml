@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "matrix-markets-api"
+version = "1.0.0"
+description = "Python client for the Matrix Markets API"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+keywords = ["matrix-markets", "trading", "hyperliquid", "perpetuals", "api"]
+dependencies = [
+    "aiohttp>=3.9",
+    "websockets>=12.0",
+]
+
+[project.optional-dependencies]
+dev = ["mypy", "ruff"]
+
+[tool.setuptools.packages.find]
+include = ["matrix_markets*"]
